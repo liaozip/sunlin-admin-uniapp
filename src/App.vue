@@ -13,7 +13,6 @@ onShow((options) => {
   console.log('App.vue onShow', options)
 
   // 微信环境可能清理本地缓存，导致登录态仍在但字典缓存丢失，这里做一次非阻塞补偿加载
-  // 对应 https://t.zsxq.com/boU4A 帖子
   const tokenStore = useTokenStore()
   const dictStore = useDictStore()
   if (tokenStore.updateNowTime().hasLogin && !dictStore.isLoaded) {

@@ -48,9 +48,16 @@ def git(*args):
     import subprocess
     return subprocess.run(["git", *args], capture_output=True, text=True, check=True).stdout
 
+SKIP_PREFIXES = ("docs/governance/", "docs/guide/", ".claude/")
+SKIP_FILES = ("README.md", "AGENTS.md")
+
 def files():
+    # 治理/技能文档豁免：其中 yudao 字样是合法的上游对照与 MIT 出处（含真实 clone URL），
+    # 参与品牌替换会把文档改坏（如 init-checklist 的 gitee clone URL），跟版时这些文件也不该被 merge 污染
     exts = {".vue", ".ts", ".tsx", ".js", ".json", ".html", ".md", ".scss", ".css", ""}
     for line in git("ls-files").splitlines():
+        if line.startswith(SKIP_PREFIXES) or line in SKIP_FILES:
+            continue
         p = Path(line)
         if p.suffix in exts or p.name.startswith((".env", "env.")) or p.name in ("manifest.config.ts", "pages.config.ts"):
             yield p

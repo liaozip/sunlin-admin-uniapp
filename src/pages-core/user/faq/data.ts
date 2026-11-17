@@ -31,14 +31,6 @@ export const faqList: FaqCategory[] = [
         title: '燊霖数智可以商用吗？',
         content: '可以，燊霖数智采用 MIT 开源协议，允许商业使用。',
       },
-      {
-        title: '燊霖数智官网地址多少？',
-        content: 'https://www.iocoder.cn',
-      },
-      {
-        title: '燊霖数智文档地址多少？',
-        content: 'https://doc.iocoder.cn',
-      },
     ],
   },
   {

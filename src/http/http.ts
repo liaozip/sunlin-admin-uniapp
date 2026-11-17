@@ -103,7 +103,6 @@ export function http<T>(options: CustomRequestOptions) {
           if (loginExpiredHandling) {
             return reject(res)
           }
-          // 对应帖子：https://t.zsxq.com/UHHUR
           // 刷新 token 后重试仍 401，说明不是 accessToken 过期，避免进入无限刷新
           if (options.__isRefreshTokenRetry) {
             await handleLoginExpired(tokenStore)

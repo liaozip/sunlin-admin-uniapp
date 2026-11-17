@@ -1,26 +1,16 @@
 {
-  "name": "unibest",
+  "name": "sunlin-admin-uniapp",
   "type": "module",
-  "version": "4.1.0",
-  "unibest-version": "4.1.0",
+  "version": "1.0.0",
   "sunlin-version": "2026.10.0-snapshot",
-  "unibest-update-time": "2025-11-07",
   "packageManager": "pnpm@10.10.0",
-  "description": "unibest - 最好的 uniapp 开发模板",
-  "generate-time": "用户创建项目时生成",
-  "author": {
-    "name": "feige996",
-    "zhName": "菲鸽",
-    "email": "1020103647@qq.com",
-    "github": "https://github.com/feige996",
-    "gitee": "https://gitee.com/feige996"
-  },
+  "description": "燊霖数智 · SunLin-DIT 管理后台 uniapp 移动端",
+  "author": "燊霖数智 · SunLin-DIT",
   "license": "MIT",
-  "homepage": "https://unibest.tech",
-  "repository": "https://github.com/feige996/unibest",
+  "homepage": "https://github.com/liaozip/sunlin-admin-uniapp",
+  "repository": "https://github.com/liaozip/sunlin-admin-uniapp",
   "bugs": {
-    "url": "https://github.com/feige996/unibest/issues",
-    "url-old": "https://github.com/codercup/unibest/issues"
+    "url": "https://github.com/liaozip/sunlin-admin-uniapp/issues"
   },
   "engines": {
     "node": ">=20",

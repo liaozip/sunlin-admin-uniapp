@@ -20,7 +20,7 @@
     <UserHeader />
     <!-- Banner 轮播图 -->
     <HomeBanner />
-    <!-- 菜单区域（占满剩余高度，内部独立滚动），对应 https://t.zsxq.com/RMwwV -->
+    <!-- 菜单区域（占满剩余高度，内部独立滚动） -->
     <MenuSection class="min-h-0 flex-1" />
   </view>
 </template>
