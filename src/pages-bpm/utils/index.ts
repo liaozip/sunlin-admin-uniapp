@@ -13,14 +13,6 @@ const PC_TO_MOBILE_PATH_MAP: Record<string, string> = {
   // OA 请假（同分包，内嵌）
   '/bpm/oa/leave/create': '/pages-bpm/oa/leave/create/index',
   '/bpm/oa/leave/detail': '/pages-bpm/oa/leave/detail/index',
-  // CRM 合同审批（跨分包，仅详情，跳转）
-  '/crm/contract/detail': '/pages-crm/contract/detail/index',
-  // CRM 回款审批（跨分包，仅详情，跳转）
-  '/crm/receivable/detail': '/pages-crm/receivable/detail/index',
-  // OA 公文发文审批（跨分包，仅详情，跳转）
-  '/oa/officialdoc/send/detail': '/pages-oa/officialdoc/send/detail/index',
-  // OA 公文收文审批（跨分包，仅详情，跳转）
-  '/oa/officialdoc/receive/detail': '/pages-oa/officialdoc/receive/detail/index',
 }
 
 /**

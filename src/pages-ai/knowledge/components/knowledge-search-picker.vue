@@ -12,7 +12,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { YdSearchPickerExpose } from '@/components/yudao-ui'
+import type { YdSearchPickerExpose } from '@/components/sunlin-ui'
 import type { Knowledge } from '@/api/ai/knowledge/knowledge'
 import { onMounted, ref } from 'vue'
 import { getSimpleKnowledgeList } from '@/api/ai/knowledge/knowledge'

@@ -112,7 +112,7 @@ export function getBaiduMarkerUrl(point: MapCoordinate, title?: string) {
     content: title || '',
     output: 'html',
     coord_type: 'bd09ll',
-    src: 'webapp.yudao.admin',
+    src: 'webapp.sunlin.admin',
   })
   return `https://api.map.baidu.com/marker?${params.toString()}`
 }

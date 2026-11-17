@@ -98,7 +98,7 @@
 <script lang="ts" setup>
 import type { MpArticle } from '@/api/mp/message'
 import { computed } from 'vue'
-import YdMap from '@/components/yudao-ui/yd-map/yd-map.vue'
+import YdMap from '@/components/sunlin-ui/yd-map/yd-map.vue'
 import { gcj02ToBd09 } from '@/utils/coordinate'
 import { toFiniteNumber } from '@/utils/format'
 import { openUrl } from '@/utils/url'
